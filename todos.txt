@@ -1,0 +1,6 @@
+make sport
+study python
+clean the Room
+fix the car
+sleep well
+open the door
