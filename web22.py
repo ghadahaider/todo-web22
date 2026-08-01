@@ -9,7 +9,7 @@ def add_todo():
     print(todos)
     functions.write_todos(todos)
 
-st.title('M First App')
+st.title('MY First App')
 st.subheader('HERE YOU CAN MANGE YOUR LIFE')
 st.write("let's get started")
 
